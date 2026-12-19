@@ -1397,7 +1397,7 @@
   {
    "id": 120,
    "familia_id": 4,
-   "nombre": "Jager+Red Bool",
+   "nombre": "Jager+Red Bull",
    "precio": 120000,
    "orden": 4,
    "activo": 1,
@@ -1410,20 +1410,27 @@
    "nombre": "General",
    "precio": 0,
    "orden": 1,
-   "activo": 0
+   "activo": 0,
+   "consumicion_desde": "",
+   "consumicion_hasta": ""
   },
   {
    "id": 2,
    "nombre": "Antique",
    "precio": 10000,
    "orden": 2,
-   "activo": 1
+   "activo": 1,
+   "consumicion_desde": "",
+   "consumicion_hasta": ""
   }
  ],
  "config": {
+  "cumple_cada": "4",
+  "cumple_desde": "02:00",
+  "cumple_hasta": "03:30",
   "nombre_bar": "Antique",
   "precio_vaso": "3000"
  },
- "version": 1797141971642,
- "publicado": "2026-12-13T03:06:11"
+ "version": 1797713456418,
+ "publicado": "2026-12-19T17:50:56"
 }
