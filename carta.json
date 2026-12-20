@@ -1397,7 +1397,7 @@
   {
    "id": 120,
    "familia_id": 4,
-   "nombre": "Jager+Red Bull",
+   "nombre": "Jager+Red Bool",
    "precio": 120000,
    "orden": 4,
    "activo": 1,
@@ -1426,11 +1426,11 @@
  ],
  "config": {
   "cumple_cada": "4",
-  "cumple_desde": "02:00",
-  "cumple_hasta": "03:30",
+  "cumple_desde": "",
+  "cumple_hasta": "",
   "nombre_bar": "Antique",
   "precio_vaso": "3000"
  },
- "version": 1797713456418,
- "publicado": "2026-12-19T17:50:56"
+ "version": 1797741989560,
+ "publicado": "2026-12-20T01:46:29"
 }
