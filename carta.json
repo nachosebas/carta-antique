@@ -1420,8 +1420,8 @@
    "precio": 10000,
    "orden": 2,
    "activo": 1,
-   "consumicion_desde": "",
-   "consumicion_hasta": ""
+   "consumicion_desde": "02:30",
+   "consumicion_hasta": "03:30"
   }
  ],
  "config": {
@@ -1431,6 +1431,6 @@
   "nombre_bar": "Antique",
   "precio_vaso": "3000"
  },
- "version": 1797742041629,
- "publicado": "2026-12-20T01:47:21"
+ "version": 1797792653914,
+ "publicado": "2026-12-20T15:50:53"
 }
